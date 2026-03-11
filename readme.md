@@ -78,9 +78,11 @@ The dashboard utilizes the **Seaborn Tips Dataset**.
 The model provides a baseline for understanding how financial and social factors influence tipping culture in the hospitality industry.
 
 ---
+View Online Demo: https://advanced-smart-tip-analysis-c5qe9bafw6cctaxztmywkt.streamlit.app/
 
 **Developed by:** [Akbar Pirzada](https://www.google.com/search?q=https://github.com/akbarpirzada)
 
 **Role:** AI & Machine Learning Developer
+
 
 ---
